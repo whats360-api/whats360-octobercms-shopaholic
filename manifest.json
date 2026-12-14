@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "Whats360.Shopaholic",
+  "name": "Whats360 Order Alerts for Shopaholic",
+  "version": "1.0.1",
+  "license": "GPL-3.0-or-later",
+  "icon": "assets/images/icon.png",
+  "requires": [
+    "Whats360.OrderAlerts",
+    "Lovata.Shopaholic",
+    "Lovata.OrdersShopaholic"
+  ],
+  "settings": "Whats360.OrderAlerts",
+  "records_exported": false
+}
