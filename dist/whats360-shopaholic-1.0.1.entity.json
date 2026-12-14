@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "october-plugin-package",
+  "plugin": "Whats360.Shopaholic",
+  "version": "1.0.1",
+  "license": "GPL-3.0-or-later",
+  "records_exported": false,
+  "runtime_configuration_exported": false,
+  "archive": "whats360-shopaholic-1.0.1.zip",
+  "source_layout": "plugins/whats360/shopaholic/"
+}

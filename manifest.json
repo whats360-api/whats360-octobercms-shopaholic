@@ -11,5 +11,18 @@
     "Lovata.OrdersShopaholic"
   ],
   "settings": "Whats360.OrderAlerts",
-  "records_exported": false
+  "records_exported": false,
+  "screens": {
+    "settings": "docs/images/connection.png",
+    "events": "docs/images/events.png",
+    "templates": "docs/images/templates.png",
+    "mapping": "docs/images/mapping.png",
+    "messages": "docs/images/message-log.png",
+    "guide": "docs/images/usage-guide.png"
+  },
+  "documentation": {
+    "ar": "docs/ar/screens.md",
+    "en": "docs/en/screens.md",
+    "pdf": "docs/whats360-shopaholic-ar.pdf"
+  }
 }
