@@ -10,7 +10,7 @@ Connects Lovata Shopaholic orders to the Whats360 Order Alerts base plugin. The 
 
 ## Requirements
 
-October CMS 4.4, PHP 8.2 or newer, and outbound HTTPS. The base integration requires cURL and a Whats360 account with a connected device. Install [Whats360 Order Alerts](https://github.com/whats360-api/whats360-octobercms-orderalerts), `Lovata.Shopaholic`, and `Lovata.OrdersShopaholic` before installing this adapter.
+Tested on October CMS 4.4.15. Requires October CMS 4.4, PHP 8.2 or newer, and outbound HTTPS. The base integration requires cURL and a Whats360 account with a connected device. Install [Whats360 Order Alerts](https://github.com/whats360-api/whats360-octobercms-orderalerts), `Lovata.Shopaholic`, and `Lovata.OrdersShopaholic` before installing this adapter.
 
 ## Install
 

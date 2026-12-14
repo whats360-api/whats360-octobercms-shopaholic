@@ -29,7 +29,7 @@ The **Create** action belongs to Shopaholic and can produce an alert; use only a
 
 ![Delivery fields](../images/delivery.png)
 
-**Send immediately** tries the API in the order event flow. With it off, the scheduler processes queued alerts. **Attempts per message** limits total attempts (default 3). **Minutes between attempts** is the base delay (default 5); after a failure, the wait is the base multiplied by attempts made. In the site root, `php artisan whats360:alerts:send --limit=25` processes due entries; check the recipients before using it. The command is scheduled every minute when October's scheduler runs.
+**Send immediately** tries the API in the order event flow. With it off, the scheduler processes queued alerts. **Attempts per message** limits total attempts (default 3). **Minutes between attempts** is the base delay (default 5); after a failure, the wait is the base multiplied by attempts made. In the site root, `php artisan whats360:alerts:send --limit=25` processes due entries; check the recipients before using it. The command runs every minute when the October scheduler runs. It picks due rows by ascending ID. The command's failed counter includes attempts that may be retried. The duplicate guard reuses queued or sent rows with identical event, order number, normalized recipient and rendered text; it does not guarantee exactly-once delivery.
 
 ## Events and message fields
 
@@ -78,7 +78,7 @@ Enter one `code=event_key` mapping per line, using your store's code. Example: `
 | Status / Attempts | Queue state and attempts already made. |
 | HTTP / Message / Reason | Service HTTP response, rendered text, and available error information. |
 
-Click a sortable column header to change the order. `queued` is waiting, `sent` means the service accepted the send request, `failed` means retry attempts ran out, and `skipped` means no usable recipient was supplied. `sent` and HTTP 200 are not proof of delivery or read status. The log does not support editing, deleting or resending an alert.
+The log shows 30 rows per page and sorts by descending ID by default. Click a sortable column header to change the order. `queued` is waiting, `sent` means the service accepted the send request, `failed` means retry attempts ran out, and `skipped` means no usable recipient was supplied. `sent` and HTTP 200 are not proof of delivery or read status. The log does not support editing, deleting or resending an alert.
 
 ## In-plugin guide
 
